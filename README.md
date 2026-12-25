@@ -53,23 +53,42 @@
 ### ◈ THE ARMORY
 
 <div align="center">
-
-<sub><strong>LANGUAGES</strong></sub>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js&theme=dark&perline=5" alt="C++, Java, Python, TypeScript, JavaScript" />
-
-<br/><br/>
-
-<sub><strong>WEB &amp; RUNTIME</strong></sub>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,html,css&theme=dark&perline=4" alt="React, Node.js, HTML5, CSS3" />
-
-<br/><br/>
-
-<sub><strong>DATA, INFRA &amp; WORKFLOW</strong></sub>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,docker,git,github,vscode&theme=dark&perline=5" alt="PostgreSQL, Docker, Git, GitHub, VS Code" />
-
+<table>
+  <tr>
+    <td align="center"><strong><code>&nbsp;LANGUAGES&nbsp;</code></strong></td>
+    <td align="center">
+      <img height="32" src="https://img.shields.io/badge/C++-050C0A?style=for-the-badge&logo=cplusplus&logoColor=34D399&labelColor=081C15" alt="C++" />
+      <img height="32" src="https://img.shields.io/badge/Java-050C0A?style=for-the-badge&logo=openjdk&logoColor=D4AF37&labelColor=081C15" alt="Java" />
+      <img height="32" src="https://img.shields.io/badge/Python-050C0A?style=for-the-badge&logo=python&logoColor=34D399&labelColor=081C15" alt="Python" />
+      <img height="32" src="https://img.shields.io/badge/TypeScript-050C0A?style=for-the-badge&logo=typescript&logoColor=D4AF37&labelColor=081C15" alt="TypeScript" />
+      <img height="32" src="https://img.shields.io/badge/JavaScript-050C0A?style=for-the-badge&logo=javascript&logoColor=34D399&labelColor=081C15" alt="JavaScript" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong><code>&nbsp;WEB &amp; RUNTIME&nbsp;</code></strong></td>
+    <td align="center">
+      <img height="32" src="https://img.shields.io/badge/React-050C0A?style=for-the-badge&logo=react&logoColor=34D399&labelColor=081C15" alt="React" />
+      <img height="32" src="https://img.shields.io/badge/Node.js-050C0A?style=for-the-badge&logo=nodedotjs&logoColor=D4AF37&labelColor=081C15" alt="Node.js" />
+      <img height="32" src="https://img.shields.io/badge/HTML5-050C0A?style=for-the-badge&logo=html5&logoColor=34D399&labelColor=081C15" alt="HTML5" />
+      <img height="32" src="https://img.shields.io/badge/CSS3-050C0A?style=for-the-badge&logo=css&logoColor=D4AF37&labelColor=081C15" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong><code>&nbsp;DATA &amp; INFRA&nbsp;</code></strong></td>
+    <td align="center">
+      <img height="32" src="https://img.shields.io/badge/PostgreSQL-050C0A?style=for-the-badge&logo=postgresql&logoColor=34D399&labelColor=081C15" alt="PostgreSQL" />
+      <img height="32" src="https://img.shields.io/badge/Docker-050C0A?style=for-the-badge&logo=docker&logoColor=D4AF37&labelColor=081C15" alt="Docker" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong><code>&nbsp;WORKFLOW&nbsp;</code></strong></td>
+    <td align="center">
+      <img height="32" src="https://img.shields.io/badge/Git-050C0A?style=for-the-badge&logo=git&logoColor=D4AF37&labelColor=081C15" alt="Git" />
+      <img height="32" src="https://img.shields.io/badge/GitHub-050C0A?style=for-the-badge&logo=github&logoColor=34D399&labelColor=081C15" alt="GitHub" />
+      <img height="32" src="https://img.shields.io/badge/NeetCode-050C0A?style=for-the-badge&logo=leetcode&logoColor=D4AF37&labelColor=081C15" alt="NeetCode" />
+    </td>
+  </tr>
+</table>
 </div>
 
 <br/>
