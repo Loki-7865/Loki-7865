@@ -53,7 +53,23 @@
 ### ◈ THE ARMORY
 
 <div align="center">
-  <img src="./assets/armory.svg" alt="Loki-7865 Tech Stack — Languages, Web, Data & Infrastructure, Workflow" width="100%" />
+
+<sub><strong>LANGUAGES</strong></sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js&theme=dark&perline=5" alt="C++, Java, Python, TypeScript, JavaScript" />
+
+<br/><br/>
+
+<sub><strong>WEB &amp; RUNTIME</strong></sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,html,css&theme=dark&perline=4" alt="React, Node.js, HTML5, CSS3" />
+
+<br/><br/>
+
+<sub><strong>DATA, INFRA &amp; WORKFLOW</strong></sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,docker,git,github,vscode&theme=dark&perline=5" alt="PostgreSQL, Docker, Git, GitHub, VS Code" />
+
 </div>
 
 <br/>
