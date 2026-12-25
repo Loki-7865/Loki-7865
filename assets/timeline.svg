@@ -1,0 +1,28 @@
+<svg width="900" height="32" viewBox="0 0 900 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FF6B35" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#EC85E8" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0B1324" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Main Sacred Timeline -->
+  <path d="M20 16 L390 16 C415 16 425 8 450 8 C475 8 485 16 510 16 L880 16"
+        stroke="url(#divGrad)" stroke-width="1.6" stroke-linecap="round" filter="url(#dGlow)"/>
+  <!-- Mirror branch -->
+  <path d="M360 16 C400 16 420 24 450 24 C480 24 500 16 540 16"
+        stroke="#EC85E8" stroke-width="1" stroke-opacity="0.45" stroke-linecap="round"/>
+  <!-- Center Nexus Diamond -->
+  <polygon points="450,11 455,16 450,21 445,16" fill="#FF6B35" filter="url(#dGlow)"/>
+  <circle cx="360" cy="16" r="2.2" fill="#FF6B35" opacity="0.8"/>
+  <circle cx="540" cy="16" r="2.2" fill="#38BDF8" opacity="0.8"/>
+</svg>

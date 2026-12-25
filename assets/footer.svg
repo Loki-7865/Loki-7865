@@ -1,0 +1,38 @@
+<svg width="900" height="90" viewBox="0 0 900 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="900" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="50%" stop-color="#1E1638"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B35" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#FF6B35" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#EC85E8" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="footClip">
+      <rect width="900" height="90" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="90" fill="url(#fGrad)"/>
+    <path d="M0 18 C160 32 300 4 450 22 C600 40 740 12 900 26"
+          stroke="url(#fLine)" stroke-width="1.6" fill="none" filter="url(#fGlow)"/>
+    <text x="450" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#FF8C5A">
+      FOR ALL TIME. ALWAYS.
+    </text>
+    <text x="450" y="73" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.6" fill="#94A3B8">
+      © Loki-7865  •  Thanks for visiting this branch of the timeline
+    </text>
+    <rect x="0.75" y="0.75" width="898.5" height="88.5" rx="13.5" stroke="#EC85E8" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+</svg>
