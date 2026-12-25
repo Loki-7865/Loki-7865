@@ -53,32 +53,7 @@
 ### ◈ THE ARMORY
 
 <div align="center">
-
-<sub><strong>LANGUAGES</strong></sub>
-<br/>
-<img src="https://img.shields.io/badge/C++-061410?style=for-the-badge&logo=cplusplus&logoColor=34D399" alt="C++" />
-<img src="https://img.shields.io/badge/Python-061410?style=for-the-badge&logo=python&logoColor=D4AF37" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-061410?style=for-the-badge&logo=typescript&logoColor=34D399" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-061410?style=for-the-badge&logo=javascript&logoColor=D4AF37" alt="JavaScript" />
-
-<br/><br/>
-
-<sub><strong>WEB &amp; RUNTIME</strong></sub>
-<br/>
-<img src="https://img.shields.io/badge/React-061410?style=for-the-badge&logo=react&logoColor=34D399" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-061410?style=for-the-badge&logo=nodedotjs&logoColor=10B981" alt="Node.js" />
-<img src="https://img.shields.io/badge/HTML5-061410?style=for-the-badge&logo=html5&logoColor=D4AF37" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-061410?style=for-the-badge&logo=css3&logoColor=34D399" alt="CSS3" />
-
-<br/><br/>
-
-<sub><strong>WORKFLOW &amp; CRAFT</strong></sub>
-<br/>
-<img src="https://img.shields.io/badge/Git-061410?style=for-the-badge&logo=git&logoColor=D4AF37" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-061410?style=for-the-badge&logo=github&logoColor=34D399" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-061410?style=for-the-badge&logo=visualstudiocode&logoColor=10B981" alt="VS Code" />
-<img src="https://img.shields.io/badge/NeetCode-061410?style=for-the-badge&logo=leetcode&logoColor=D4AF37" alt="NeetCode" />
-
+  <img src="./assets/armory.svg" alt="Loki-7865 Tech Stack — Languages, Web, Data & Infrastructure, Workflow" width="100%" />
 </div>
 
 <br/>
