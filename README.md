@@ -95,9 +95,8 @@
 <div align="center">
 
 <a href="https://github.com/Loki-7865">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Loki-7865&show_icons=true&hide_border=false&bg_color=050C0A&title_color=34D399&icon_color=D4AF37&text_color=E6F4EE&border_color=0F352A&border_radius=12&rank_icon=github" alt="Loki-7865 GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Loki-7865&custom_title=Loki-7865%27s%20GitHub%20Stats&show_icons=true&hide_border=false&bg_color=050C0A&title_color=34D399&icon_color=D4AF37&text_color=E6F4EE&border_color=0F352A&border_radius=12&rank_icon=github" alt="Loki-7865 GitHub Stats" />
 </a>
-&nbsp;
 <a href="https://github.com/Loki-7865">
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Loki-7865&layout=compact&langs_count=6&hide_border=false&bg_color=050C0A&title_color=34D399&text_color=E6F4EE&border_color=0F352A&border_radius=12" alt="Loki-7865 Top Languages" />
 </a>
