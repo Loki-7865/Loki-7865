@@ -1,135 +1,111 @@
 <div align="center">
 
-<!-- HERO BANNER (Lamentis-1 / TVA Variant Theme matching DP) -->
-<img src="./assets/header.svg" alt="Loki-7865 Variant Banner" width="100%" />
+<!-- YGGDRASIL HERO ARTWORK -->
+<img src="./assets/yggdrasil-banner.svg" alt="Yggdrasil — World Tree of Glowing Emerald Timelines" width="100%" />
+
+<br/>
+
+<!-- LOKI-7865 TITLE PLATE -->
+<img src="./assets/header.svg" alt="Loki-7865" width="100%" />
 
 <br/><br/>
 
-<!-- QUICK CONNECT & PROFILE BADGES -->
+<!-- CONNECT & STATUS BADGES -->
 <a href="https://github.com/Loki-7865">
-  <img src="https://img.shields.io/badge/GitHub-Loki--7865-0B1324?style=for-the-badge&logo=github&logoColor=EC85E8&labelColor=0B1324" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-LOKI--7865-050C0A?style=for-the-badge&logo=github&logoColor=34D399&labelColor=081C15" alt="GitHub" />
 </a>
-<!-- Replace the href values below with your actual LinkedIn, Email & LeetCode/Portfolio URLs -->
+<!-- Replace the href values below with your actual LinkedIn & Email -->
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1324?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0B1324" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-050C0A?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=081C15" alt="LinkedIn" />
 </a>
 <a href="mailto:YOUR-EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-Reach_Out-0B1324?style=for-the-badge&logo=gmail&logoColor=FF6B35&labelColor=0B1324" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-CONTACT-050C0A?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=081C15" alt="Email" />
 </a>
 <a href="https://github.com/Loki-7865?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-12_Public-0B1324?style=for-the-badge&logo=git&logoColor=FF6B35&labelColor=0B1324" alt="Repositories" />
+  <img src="https://img.shields.io/badge/REALM-YGGDRASIL-050C0A?style=for-the-badge&logo=git&logoColor=D4AF37&labelColor=081C15" alt="Realm" />
 </a>
 
 </div>
 
 <br/>
 
-<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
+<img src="./assets/timeline.svg" alt="Yggdrasil Divider" width="100%" />
 
-### 🟧 TVA Variant Dossier
+### ◈ THE CHRONICLE
 
-> *"There is no path that doesn't require a leap."* — Welcome to my corner of the multiverse.
+```text
+╔══════════════════════════════════════════════════════════════════════╗
+║  IDENTITY       ::  Loki-7865                                        ║
+║  REALM          ::  Yggdrasil — Center of the Branching Timelines    ║
+║  DISCIPLINE     ::  Full-Stack Systems  ·  Algorithms  ·  Tooling    ║
+║  CURRENT FOCUS  ::  C++  ·  Python  ·  TypeScript  ·  React          ║
+║  CREDO          ::  "For you. For all of us."                        ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
 
-- 🔭 **Currently building:** Web platforms & Python/TypeScript tools like **GridWise Energy Monitor**, **PaperPolish**, and **PDF OS**.
-- ⚔️ **Sharpening:** Data Structures, Algorithms & Competitive Programming in **C++** (`neetcode-submissions` & `Competitive_Programming`).
-- 🌱 **Exploring:** Full-stack architecture, **React / TypeScript**, and modern developer workflows.
-- 💬 **Ask me about:** `C++`, `Python`, `JavaScript / TypeScript`, `React`, and turning messy problems into clean code.
-- ⚡ **Variant Trait:** Calm on the outside, debugging three branched timelines at once on the inside.
+<div align="center">
+  <sub>
+    <code>▸</code> Building clean, resilient software &nbsp;&nbsp;·&nbsp;&nbsp;
+    <code>▸</code> Sharpening DSA &amp; competitive programming in C++ &nbsp;&nbsp;·&nbsp;&nbsp;
+    <code>▸</code> Turning complex problems into simple architecture
+  </sub>
+</div>
 
-<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
+<br/>
 
-### 🛠️ The Armory — Tech Stack
+<img src="./assets/timeline.svg" alt="Yggdrasil Divider" width="100%" />
+
+### ◈ THE ARMORY
 
 <div align="center">
 
-**Languages**
+<sub><strong>LANGUAGES</strong></sub>
 <br/>
-<img src="https://img.shields.io/badge/C++-0B1324?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++" />
-<img src="https://img.shields.io/badge/Python-0B1324?style=for-the-badge&logo=python&logoColor=FF6B35" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-0B1324?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-0B1324?style=for-the-badge&logo=javascript&logoColor=EC85E8" alt="JavaScript" />
+<img src="https://img.shields.io/badge/C++-061410?style=for-the-badge&logo=cplusplus&logoColor=34D399" alt="C++" />
+<img src="https://img.shields.io/badge/Python-061410?style=for-the-badge&logo=python&logoColor=D4AF37" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-061410?style=for-the-badge&logo=typescript&logoColor=34D399" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-061410?style=for-the-badge&logo=javascript&logoColor=D4AF37" alt="JavaScript" />
 
-<br/>
+<br/><br/>
 
-**Frontend & Ecosystem**
+<sub><strong>WEB &amp; RUNTIME</strong></sub>
 <br/>
-<img src="https://img.shields.io/badge/React-0B1324?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-0B1324?style=for-the-badge&logo=nodedotjs&logoColor=EC85E8" alt="Node.js" />
-<img src="https://img.shields.io/badge/HTML5-0B1324?style=for-the-badge&logo=html5&logoColor=FF6B35" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0B1324?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3" />
+<img src="https://img.shields.io/badge/React-061410?style=for-the-badge&logo=react&logoColor=34D399" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-061410?style=for-the-badge&logo=nodedotjs&logoColor=10B981" alt="Node.js" />
+<img src="https://img.shields.io/badge/HTML5-061410?style=for-the-badge&logo=html5&logoColor=D4AF37" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-061410?style=for-the-badge&logo=css3&logoColor=34D399" alt="CSS3" />
 
-<br/>
+<br/><br/>
 
-**Tools & Practice**
+<sub><strong>WORKFLOW &amp; CRAFT</strong></sub>
 <br/>
-<img src="https://img.shields.io/badge/Git-0B1324?style=for-the-badge&logo=git&logoColor=FF6B35" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0B1324?style=for-the-badge&logo=github&logoColor=EC85E8" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-0B1324?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" alt="VS Code" />
-<img src="https://img.shields.io/badge/NeetCode-0B1324?style=for-the-badge&logo=leetcode&logoColor=FF6B35" alt="NeetCode" />
+<img src="https://img.shields.io/badge/Git-061410?style=for-the-badge&logo=git&logoColor=D4AF37" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-061410?style=for-the-badge&logo=github&logoColor=34D399" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-061410?style=for-the-badge&logo=visualstudiocode&logoColor=10B981" alt="VS Code" />
+<img src="https://img.shields.io/badge/NeetCode-061410?style=for-the-badge&logo=leetcode&logoColor=D4AF37" alt="NeetCode" />
 
 </div>
 
-<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
+<br/>
 
-### 🌌 Featured Branches — Projects
+<img src="./assets/timeline.svg" alt="Yggdrasil Divider" width="100%" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Loki-7865/gridwise-energy-monitor"><strong>⚡ gridwise-energy-monitor</strong></a>
-      <br/>
-      <sub><code>Python</code> • Energy monitoring & analytics project built to track and reason about power usage cleanly.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Loki-7865/paperpolish"><strong>📝 paperpolish</strong></a>
-      <br/>
-      <sub><code>TypeScript</code> • A sleek TypeScript utility focused on refining and polishing documents/papers.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Loki-7865/pdf_os_repo"><strong>📄 pdf_os_repo</strong></a>
-      <br/>
-      <sub><code>TypeScript</code> • Document workflow & PDF tooling built in TypeScript.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Loki-7865/LokiPlaceMe"><strong>🎯 LokiPlaceMe</strong></a>
-      <br/>
-      <sub><code>React</code> • Campus-to-corporate placement platform connecting students with recruiters.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Loki-7865/neetcode-submissions"><strong>🧠 neetcode-submissions</strong></a>
-      <br/>
-      <sub><code>C++</code> • My curated NeetCode.io problem-solving archive & algorithmic solutions.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Loki-7865/Competitive_Programming"><strong>⚔️ Competitive_Programming</strong></a>
-      <br/>
-      <sub><code>C++</code> • Practice solutions, templates, and speed-solving drills for contests.</sub>
-    </td>
-  </tr>
-</table>
-
-<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
-
-### 📊 Sacred Timeline — Stats & Activity
+### ◈ THE SACRED TIMELINE — METRICS
 
 <div align="center">
 
 <a href="https://github.com/Loki-7865">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Loki-7865&show_icons=true&hide_border=false&bg_color=0B1324&title_color=FF6B35&icon_color=EC85E8&text_color=E2E8F0&border_color=233252&border_radius=12&rank_icon=github" alt="Loki-7865 GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Loki-7865&show_icons=true&hide_border=false&bg_color=050C0A&title_color=34D399&icon_color=D4AF37&text_color=E6F4EE&border_color=0F352A&border_radius=12&rank_icon=github" alt="Loki-7865 GitHub Stats" />
 </a>
 &nbsp;
 <a href="https://github.com/Loki-7865">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Loki-7865&layout=compact&langs_count=6&hide_border=false&bg_color=0B1324&title_color=FF6B35&text_color=E2E8F0&border_color=233252&border_radius=12" alt="Loki-7865 Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Loki-7865&layout=compact&langs_count=6&hide_border=false&bg_color=050C0A&title_color=34D399&text_color=E6F4EE&border_color=0F352A&border_radius=12" alt="Loki-7865 Top Languages" />
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/Loki-7865">
-  <img src="https://streak-stats.demolab.com?user=Loki-7865&theme=dark&hide_border=false&background=0B1324&border=233252&stroke=233252&ring=FF6B35&fire=FF6B35&currStreakNum=EC85E8&sideNums=E2E8F0&currStreakLabel=EC85E8&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Loki-7865&theme=dark&hide_border=false&background=050C0A&border=0F352A&stroke=0F352A&ring=10B981&fire=D4AF37&currStreakNum=34D399&sideNums=E6F4EE&currStreakLabel=D4AF37&sideLabels=8BA89E&dates=4A6B5F&border_radius=12" alt="GitHub Streak" />
 </a>
 
 </div>

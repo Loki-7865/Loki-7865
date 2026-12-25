@@ -1,44 +1,26 @@
-<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="128" viewBox="0 0 900 128" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Lamentis-1 Cosmic Sky Gradient matching avatar DP -->
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3B1D5E"/>
-      <stop offset="32%" stop-color="#A855C7"/>
-      <stop offset="56%" stop-color="#EC85E8"/>
-      <stop offset="72%" stop-color="#4B5EAA"/>
-      <stop offset="100%" stop-color="#0B1324"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050C0A"/>
+      <stop offset="50%" stop-color="#081A14"/>
+      <stop offset="100%" stop-color="#050C0A"/>
     </linearGradient>
 
-    <!-- Dark overlay for crisp text legibility -->
-    <linearGradient id="scrim" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090F1E" stop-opacity="0.72"/>
-      <stop offset="55%" stop-color="#090F1E" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#090F1E" stop-opacity="0.62"/>
+    <linearGradient id="emeraldGold" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#10B981" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#34D399" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Ground fade -->
-    <linearGradient id="groundFade" x1="0" y1="160" x2="0" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1528" stop-opacity="0"/>
-      <stop offset="55%" stop-color="#0B1528" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#070C17" stop-opacity="1"/>
+    <linearGradient id="titleGrad" x1="250" y1="30" x2="650" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6F4EE"/>
+      <stop offset="50%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#E5C158"/>
     </linearGradient>
 
-    <!-- Variant Orange Glow -->
-    <linearGradient id="variantGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FF6B35"/>
-      <stop offset="100%" stop-color="#FF914D"/>
-    </linearGradient>
-
-    <!-- Sacred Timeline Branch Glow -->
-    <linearGradient id="timelineGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF6B35" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#FF6B35" stop-opacity="0.9"/>
-      <stop offset="55%" stop-color="#EC85E8" stop-opacity="0.9"/>
-      <stop offset="80%" stop-color="#38BDF8" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </linearGradient>
-
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+    <filter id="glow" x="-30%" y="-50%" width="160%" height="200%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
@@ -46,144 +28,43 @@
       </feMerge>
     </filter>
 
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <clipPath id="cardClip">
-      <rect width="900" height="280" rx="16"/>
-    </clipPath>
-
     <style>
-      .twinkle1 { animation: twinkle 3.6s ease-in-out infinite; }
-      .twinkle2 { animation: twinkle 4.8s ease-in-out infinite 1.2s; }
-      .twinkle3 { animation: twinkle 2.9s ease-in-out infinite 0.6s; }
-      .pulse-line {
-        stroke-dasharray: 1200;
-        stroke-dashoffset: 1200;
-        animation: drawLine 2.4s ease-out forwards;
-      }
-      .glow-dot { animation: pulseDot 2.8s ease-in-out infinite; }
-      .badge-pulse { animation: badgeBreath 3.5s ease-in-out infinite; }
-
-      @keyframes twinkle {
-        0%, 100% { opacity: 0.25; }
-        50% { opacity: 0.95; }
-      }
-      @keyframes drawLine {
-        to { stroke-dashoffset: 0; }
-      }
-      @keyframes pulseDot {
-        0%, 100% { opacity: 0.65; transform: scale(1); }
-        50% { opacity: 1; transform: scale(1.25); }
-      }
-      @keyframes badgeBreath {
-        0%, 100% { opacity: 0.9; }
+      .pulse { animation: breathe 3.6s ease-in-out infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.65; }
         50% { opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .twinkle1, .twinkle2, .twinkle3, .pulse-line, .glow-dot, .badge-pulse {
-          animation: none;
-          stroke-dashoffset: 0;
-        }
+        .pulse { animation: none; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Background Sky -->
-    <rect width="900" height="280" fill="url(#sky)"/>
+  <rect width="900" height="128" rx="14" fill="url(#bgGrad)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="126.5" rx="13.5" stroke="#10B981" stroke-opacity="0.24" stroke-width="1.5"/>
 
-    <!-- Subtle cosmic stars -->
-    <g fill="#FFFFFF">
-      <circle class="twinkle1" cx="95" cy="42" r="1.4"/>
-      <circle class="twinkle2" cx="210" cy="28" r="1.1"/>
-      <circle class="twinkle3" cx="355" cy="54" r="1.6"/>
-      <circle class="twinkle1" cx="480" cy="30" r="1.2"/>
-      <circle class="twinkle2" cx="620" cy="48" r="1.5"/>
-      <circle class="twinkle3" cx="740" cy="26" r="1.3"/>
-      <circle class="twinkle1" cx="835" cy="60" r="1.4"/>
-      <circle class="twinkle2" cx="145" cy="86" r="0.9"/>
-      <circle class="twinkle3" cx="560" cy="78" r="1.0"/>
-      <circle class="twinkle1" cx="790" cy="92" r="1.1"/>
-    </g>
+  <!-- Subtle top & bottom emerald-gold hairline -->
+  <line x1="80" y1="18" x2="820" y2="18" stroke="url(#emeraldGold)" stroke-width="1"/>
+  <line x1="120" y1="110" x2="780" y2="110" stroke="url(#emeraldGold)" stroke-width="1"/>
 
-    <!-- Lamentis-1 distant jagged mesas/mountains silhouette -->
-    <path d="M0 190 L55 152 L115 168 L175 138 L240 162 L295 150 L365 172 L430 144 L485 166 L545 132 L610 154 L675 136 L745 158 L810 140 L900 164 L900 280 L0 280 Z"
-          fill="#1B2A4A" fill-opacity="0.72"/>
-    <path d="M0 212 L80 182 L160 198 L250 176 L340 204 L445 186 L540 202 L645 174 L735 196 L825 180 L900 198 L900 280 L0 280 Z"
-          fill="#0E1A30" fill-opacity="0.92"/>
-
-    <!-- Minimalist Variant Silhouette (right side, clean & subtle) -->
-    <g transform="translate(745, 118)" opacity="0.92">
-      <!-- Subtle aura behind silhouette -->
-      <ellipse cx="42" cy="52" rx="46" ry="52" fill="#EC85E8" opacity="0.18" filter="url(#softGlow)"/>
-      <!-- Head & hair -->
-      <path d="M32 24 C32 10 52 10 52 24 C54 32 52 38 48 41 L36 41 C31 38 29 31 32 24 Z" fill="#09101E"/>
-      <!-- Jacket torso -->
-      <path d="M22 44 C26 39 58 39 62 44 L72 86 L60 92 L58 70 L56 108 L26 108 L24 70 L20 90 L10 84 Z" fill="#0F1C33" stroke="#243B61" stroke-width="1"/>
-      <!-- Tiny glowing orange VARIANT stamp on jacket back -->
-      <rect x="27" y="59" width="29" height="9" rx="1.5" fill="none"/>
-      <text x="41.5" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="6.4" font-weight="800" letter-spacing="0.4" fill="#FF6B35" filter="url(#glow)">VARIANT</text>
-      <!-- Subtle TVA collar line -->
-      <path d="M33 42 L42 48 L51 42" stroke="#334E78" stroke-width="1.2" fill="none"/>
-    </g>
-
-    <!-- Scrim & ground fade -->
-    <rect width="900" height="280" fill="url(#scrim)"/>
-    <rect width="900" height="280" fill="url(#groundFade)"/>
-
-    <!-- Subtle Loki horns emblem motif (top-left minimal line art) -->
-    <g transform="translate(52, 46)" filter="url(#glow)">
-      <path d="M0 20 C2 6 12 0 18 10 C12 8 7 12 6 20 Z" fill="#FF6B35" opacity="0.9"/>
-      <path d="M30 20 C28 6 18 0 12 10 C18 8 23 12 24 20 Z" fill="#FF6B35" opacity="0.9"/>
-    </g>
-
-    <!-- TVA Dossier Pill -->
-    <g transform="translate(92, 43)" class="badge-pulse">
-      <rect width="176" height="24" rx="12" fill="#0D1628" fill-opacity="0.82" stroke="#FF6B35" stroke-width="1.2"/>
-      <circle cx="14" cy="12" r="3.5" fill="#FF6B35" class="glow-dot"/>
-      <text x="26" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#FF8C5A">VARIANT // L1130</text>
-    </g>
-
-    <!-- Main Handle -->
-    <text x="52" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="2.4" fill="#F8FAFC">
-      LOKI-7865
-    </text>
-
-    <!-- Role + Tagline -->
-    <text x="54" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="600" letter-spacing="0.8" fill="#EC85E8">
-      Developer  •  Problem Solver  •  Builder
-    </text>
-
-    <!-- Quote -->
-    <text x="54" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-style="italic" fill="#CBD5E1" opacity="0.92">
-      "Burdened with glorious purpose — crafting clean systems across branched timelines."
-    </text>
-
-    <!-- Sacred Timeline Animated Wave -->
-    <path class="pulse-line"
-          d="M0 242 C110 242 150 232 230 238 C310 244 360 250 450 240 C540 230 610 220 710 238 C790 252 840 244 900 240"
-          stroke="url(#timelineGrad)" stroke-width="2.2" fill="none" filter="url(#glow)"/>
-    <!-- Branched nexus line -->
-    <path class="pulse-line"
-          d="M230 238 C280 226 330 214 405 216 C455 217 490 228 540 232"
-          stroke="#EC85E8" stroke-width="1.2" stroke-opacity="0.7" fill="none"/>
-    <!-- Nexus node dots -->
-    <circle cx="230" cy="238" r="4" fill="#FF6B35" filter="url(#glow)" class="glow-dot"/>
-    <circle cx="405" cy="216" r="3" fill="#EC85E8" filter="url(#glow)"/>
-    <circle cx="645" cy="229" r="3.5" fill="#38BDF8" filter="url(#glow)"/>
-
-    <!-- Subtle bottom-right coordinates -->
-    <text x="852" y="264" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4" fill="#64748B">
-      TIMELINE: LAMENTIS-1  //  STATUS: ACTIVE
-    </text>
-
-    <!-- Outer border -->
-    <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="15.5" stroke="#EC85E8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Minimal Loki crown horns diamond crest -->
+  <g transform="translate(450, 18)" filter="url(#glow)" class="pulse">
+    <path d="M-16 0 C-14 -9 -6 -12 -1 -3 C-6 -5 -10 -3 -11 0 Z" fill="#D4AF37"/>
+    <path d="M16 0 C14 -9 6 -12 1 -3 C6 -5 10 -3 11 0 Z" fill="#D4AF37"/>
+    <polygon points="0,-4 4,0 0,4 -4,0" fill="#34D399"/>
   </g>
+
+  <!-- Main Username -->
+  <text x="450" y="64" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="40" font-weight="800" letter-spacing="8" fill="url(#titleGrad)">
+    LOKI-7865
+  </text>
+
+  <!-- Subtitle -->
+  <text x="450" y="92" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="11.5" font-weight="600" letter-spacing="3.6" fill="#6EE7B7" opacity="0.92">
+    DEVELOPER  ·  PROBLEM SOLVER  ·  WEAVER OF TIMELINES
+  </text>
 </svg>
