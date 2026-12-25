@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- YGGDRASIL HERO ARTWORK -->
-<img src="./assets/yggdrasil-banner.svg" alt="Yggdrasil — World Tree of Glowing Emerald Timelines" width="100%" />
+<img src="./assets/yggdrasil-banner.jpg" alt="Yggdrasil — World Tree of Glowing Emerald Timelines" width="100%" />
 
 <br/>
 

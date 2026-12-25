@@ -1,12 +1,12 @@
-<svg width="900" height="128" viewBox="0 0 900 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="128" viewBox="0 0 960 128" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="128" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="128" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050C0A"/>
       <stop offset="50%" stop-color="#081A14"/>
       <stop offset="100%" stop-color="#050C0A"/>
     </linearGradient>
 
-    <linearGradient id="emeraldGold" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="emeraldGold" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
       <stop offset="25%" stop-color="#10B981" stop-opacity="0.85"/>
       <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.95"/>
@@ -14,14 +14,22 @@
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="titleGrad" x1="250" y1="30" x2="650" y2="85" gradientUnits="userSpaceOnUse">
+    <!-- Animated shimmer sweep across lines -->
+    <linearGradient id="shimmer" x1="-240" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F3D27A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="280" y1="30" x2="680" y2="85" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#E6F4EE"/>
       <stop offset="50%" stop-color="#6EE7B7"/>
       <stop offset="100%" stop-color="#E5C158"/>
     </linearGradient>
 
-    <filter id="glow" x="-30%" y="-50%" width="160%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+    <filter id="glow" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -29,42 +37,49 @@
     </filter>
 
     <style>
-      .pulse { animation: breathe 3.6s ease-in-out infinite; }
+      .crest { animation: breathe 4s ease-in-out infinite; }
+      .sub { animation: fadeSub 6s ease-in-out infinite; }
       @keyframes breathe {
-        0%, 100% { opacity: 0.65; }
+        0%, 100% { opacity: 0.68; }
+        50% { opacity: 1; }
+      }
+      @keyframes fadeSub {
+        0%, 100% { opacity: 0.72; }
         50% { opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .pulse { animation: none; }
+        .crest, .sub { animation: none; }
       }
     </style>
   </defs>
 
-  <rect width="900" height="128" rx="14" fill="url(#bgGrad)"/>
-  <rect x="0.75" y="0.75" width="898.5" height="126.5" rx="13.5" stroke="#10B981" stroke-opacity="0.24" stroke-width="1.5"/>
+  <rect width="960" height="128" rx="14" fill="url(#bgGrad)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="126.5" rx="13.5" stroke="#10B981" stroke-opacity="0.24" stroke-width="1.5"/>
 
-  <!-- Subtle top & bottom emerald-gold hairline -->
-  <line x1="80" y1="18" x2="820" y2="18" stroke="url(#emeraldGold)" stroke-width="1"/>
-  <line x1="120" y1="110" x2="780" y2="110" stroke="url(#emeraldGold)" stroke-width="1"/>
+  <!-- Subtle base & animated shimmer hairlines -->
+  <line x1="80" y1="18" x2="880" y2="18" stroke="url(#emeraldGold)" stroke-width="1"/>
+  <line x1="80" y1="18" x2="880" y2="18" stroke="url(#shimmer)" stroke-width="1.8"/>
+  <line x1="120" y1="110" x2="840" y2="110" stroke="url(#emeraldGold)" stroke-width="1"/>
+  <line x1="120" y1="110" x2="840" y2="110" stroke="url(#shimmer)" stroke-width="1.6"/>
 
-  <!-- Minimal Loki crown horns diamond crest -->
-  <g transform="translate(450, 18)" filter="url(#glow)" class="pulse">
+  <!-- Minimal Loki crown crest with subtle pulse -->
+  <g transform="translate(480, 18)" filter="url(#glow)" class="crest">
     <path d="M-16 0 C-14 -9 -6 -12 -1 -3 C-6 -5 -10 -3 -11 0 Z" fill="#D4AF37"/>
     <path d="M16 0 C14 -9 6 -12 1 -3 C6 -5 10 -3 11 0 Z" fill="#D4AF37"/>
     <polygon points="0,-4 4,0 0,4 -4,0" fill="#34D399"/>
   </g>
 
   <!-- Main Username -->
-  <text x="450" y="64" text-anchor="middle"
+  <text x="480" y="64" text-anchor="middle"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="40" font-weight="800" letter-spacing="8" fill="url(#titleGrad)">
+        font-size="42" font-weight="800" letter-spacing="9" fill="url(#titleGrad)">
     LOKI-7865
   </text>
 
-  <!-- Subtitle -->
-  <text x="450" y="92" text-anchor="middle"
+  <!-- Subtle breathing subtitle -->
+  <text x="480" y="92" text-anchor="middle" class="sub"
         font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
-        font-size="11.5" font-weight="600" letter-spacing="3.6" fill="#6EE7B7" opacity="0.92">
+        font-size="11.5" font-weight="600" letter-spacing="3.8" fill="#6EE7B7">
     DEVELOPER  ·  PROBLEM SOLVER  ·  WEAVER OF TIMELINES
   </text>
 </svg>
