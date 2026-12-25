@@ -1,28 +1,33 @@
-<svg width="960" height="128" viewBox="0 0 960 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="200" viewBox="0 0 960 200" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050C0A"/>
-      <stop offset="50%" stop-color="#081A14"/>
-      <stop offset="100%" stop-color="#050C0A"/>
-    </linearGradient>
+    <radialGradient id="heroBg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#0B2E21"/>
+      <stop offset="48%" stop-color="#061712"/>
+      <stop offset="100%" stop-color="#030907"/>
+    </radialGradient>
+
+    <radialGradient id="aura" cx="50%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#030907" stop-opacity="0"/>
+    </radialGradient>
 
     <linearGradient id="emeraldGold" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#10B981" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#34D399" stop-opacity="0.85"/>
+      <stop offset="22%" stop-color="#10B981" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.96"/>
+      <stop offset="78%" stop-color="#34D399" stop-opacity="0.82"/>
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Animated shimmer sweep across lines -->
-    <linearGradient id="shimmer" x1="-240" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="shimmer" x1="-260" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F3D27A" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F3D27A" stop-opacity="0.98"/>
       <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="5.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1240 0" dur="4.8s" repeatCount="indefinite"/>
     </linearGradient>
 
-    <linearGradient id="titleGrad" x1="280" y1="30" x2="680" y2="85" gradientUnits="userSpaceOnUse">
+    <linearGradient id="titleGrad" x1="280" y1="60" x2="680" y2="128" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#E6F4EE"/>
       <stop offset="50%" stop-color="#6EE7B7"/>
       <stop offset="100%" stop-color="#E5C158"/>
@@ -36,50 +41,88 @@
       </feMerge>
     </filter>
 
+    <clipPath id="hClip"><rect width="960" height="200" rx="16"/></clipPath>
+
     <style>
-      .crest { animation: breathe 4s ease-in-out infinite; }
-      .sub { animation: fadeSub 6s ease-in-out infinite; }
-      @keyframes breathe {
-        0%, 100% { opacity: 0.68; }
-        50% { opacity: 1; }
-      }
-      @keyframes fadeSub {
-        0%, 100% { opacity: 0.72; }
-        50% { opacity: 1; }
-      }
+      .crest { animation: breathe 3.8s ease-in-out infinite; }
+      .auraPulse { animation: auraBreathe 5.2s ease-in-out infinite; }
+      .t1 { animation: tw 3.1s ease-in-out infinite; }
+      .t2 { animation: tw 4.4s ease-in-out infinite 1.2s; }
+      .t3 { animation: tw 2.7s ease-in-out infinite 0.5s; }
+      .sub { animation: fadeSub 5.5s ease-in-out infinite; }
+      @keyframes breathe { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes auraBreathe { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes tw { 0%,100% { opacity: 0.2; } 50% { opacity: 0.95; } }
+      @keyframes fadeSub { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
       @media (prefers-reduced-motion: reduce) {
-        .crest, .sub { animation: none; }
+        .crest, .auraPulse, .t1, .t2, .t3, .sub { animation: none; }
       }
     </style>
   </defs>
 
-  <rect width="960" height="128" rx="14" fill="url(#bgGrad)"/>
-  <rect x="0.75" y="0.75" width="958.5" height="126.5" rx="13.5" stroke="#10B981" stroke-opacity="0.24" stroke-width="1.5"/>
+  <g clip-path="url(#hClip)">
+    <rect width="960" height="200" fill="url(#heroBg)"/>
+    <rect width="960" height="200" fill="url(#aura)" class="auraPulse"/>
 
-  <!-- Subtle base & animated shimmer hairlines -->
-  <line x1="80" y1="18" x2="880" y2="18" stroke="url(#emeraldGold)" stroke-width="1"/>
-  <line x1="80" y1="18" x2="880" y2="18" stroke="url(#shimmer)" stroke-width="1.8"/>
-  <line x1="120" y1="110" x2="840" y2="110" stroke="url(#emeraldGold)" stroke-width="1"/>
-  <line x1="120" y1="110" x2="840" y2="110" stroke="url(#shimmer)" stroke-width="1.6"/>
+    <!-- Subtle twinkling stars -->
+    <g>
+      <circle class="t1" cx="88" cy="42" r="1.4" fill="#6EE7B7"/>
+      <circle class="t2" cx="174" cy="76" r="1.1" fill="#D4AF37"/>
+      <circle class="t3" cx="256" cy="34" r="1.3" fill="#A7F3D0"/>
+      <circle class="t1" cx="708" cy="36" r="1.2" fill="#D4AF37"/>
+      <circle class="t2" cx="792" cy="78" r="1.4" fill="#6EE7B7"/>
+      <circle class="t3" cx="876" cy="44" r="1.1" fill="#E6F4EE"/>
+      <circle class="t2" cx="132" cy="138" r="1.0" fill="#34D399"/>
+      <circle class="t1" cx="834" cy="142" r="1.2" fill="#D4AF37"/>
+    </g>
 
-  <!-- Minimal Loki crown crest with subtle pulse -->
-  <g transform="translate(480, 18)" filter="url(#glow)" class="crest">
-    <path d="M-16 0 C-14 -9 -6 -12 -1 -3 C-6 -5 -10 -3 -11 0 Z" fill="#D4AF37"/>
-    <path d="M16 0 C14 -9 6 -12 1 -3 C6 -5 10 -3 11 0 Z" fill="#D4AF37"/>
-    <polygon points="0,-4 4,0 0,4 -4,0" fill="#34D399"/>
+    <!-- Gentle flowing Sacred Timeline wave behind title -->
+    <path d="M0 158 C180 142 320 174 480 156 C640 138 780 172 960 154"
+          stroke="url(#emeraldGold)" stroke-width="1.2" opacity="0.55" fill="none"/>
+    <path d="M0 158 C180 142 320 174 480 156 C640 138 780 172 960 154"
+          stroke="url(#shimmer)" stroke-width="1.9" fill="none"/>
+    <path d="M0 164 C210 178 360 146 480 162 C600 178 760 148 960 162"
+          stroke="#10B981" stroke-opacity="0.28" stroke-width="0.9" fill="none"/>
+
+    <!-- Traveling golden timeline spark -->
+    <circle r="2.6" fill="#F3D27A" filter="url(#glow)">
+      <animateMotion dur="5.8s" repeatCount="indefinite"
+        path="M0 158 C180 142 320 174 480 156 C640 138 780 172 960 154"/>
+      <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.1;0.9;1" dur="5.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top hairline with animated shimmer -->
+    <line x1="90" y1="22" x2="870" y2="22" stroke="url(#emeraldGold)" stroke-width="1"/>
+    <line x1="90" y1="22" x2="870" y2="22" stroke="url(#shimmer)" stroke-width="1.8"/>
+
+    <!-- Minimal Loki horned crown emblem -->
+    <g transform="translate(480, 50)" filter="url(#glow)" class="crest">
+      <path d="M-24 6 C-22 -12 -9 -18 -2 -3 C-9 -6 -16 -3 -18 6 Z" fill="#D4AF37"/>
+      <path d="M24 6 C22 -12 9 -18 2 -3 C9 -6 16 -3 18 6 Z" fill="#D4AF37"/>
+      <polygon points="0,-6 5,0 0,6 -5,0" fill="#34D399"/>
+    </g>
+
+    <!-- Main Username -->
+    <text x="480" y="108" text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="48" font-weight="800" letter-spacing="10" fill="url(#titleGrad)" filter="url(#glow)">
+      LOKI-7865
+    </text>
+
+    <!-- Subtitle -->
+    <text x="480" y="136" text-anchor="middle" class="sub"
+          font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="12" font-weight="600" letter-spacing="4" fill="#6EE7B7">
+      DEVELOPER  ·  PROBLEM SOLVER  ·  WEAVER OF TIMELINES
+    </text>
+
+    <!-- Bottom status line -->
+    <text x="480" y="185" text-anchor="middle"
+          font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="9.5" letter-spacing="3.2" fill="#6EE7B7" opacity="0.58">
+      VARIANT L1130  ·  REALM: YGGDRASIL
+    </text>
+
+    <rect x="0.75" y="0.75" width="958.5" height="198.5" rx="15.5" stroke="#10B981" stroke-opacity="0.26" stroke-width="1.5"/>
   </g>
-
-  <!-- Main Username -->
-  <text x="480" y="64" text-anchor="middle"
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="42" font-weight="800" letter-spacing="9" fill="url(#titleGrad)">
-    LOKI-7865
-  </text>
-
-  <!-- Subtle breathing subtitle -->
-  <text x="480" y="92" text-anchor="middle" class="sub"
-        font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
-        font-size="11.5" font-weight="600" letter-spacing="3.8" fill="#6EE7B7">
-    DEVELOPER  ·  PROBLEM SOLVER  ·  WEAVER OF TIMELINES
-  </text>
 </svg>

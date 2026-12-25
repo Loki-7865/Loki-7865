@@ -1,11 +1,6 @@
 <div align="center">
 
-<!-- YGGDRASIL HERO ARTWORK -->
-<img src="./assets/yggdrasil-banner.jpg" alt="Yggdrasil — World Tree of Glowing Emerald Timelines" width="100%" />
-
-<br/>
-
-<!-- LOKI-7865 TITLE PLATE -->
+<!-- ANIMATED LOKI-7865 HERO HEADER -->
 <img src="./assets/header.svg" alt="Loki-7865" width="100%" />
 
 <br/><br/>
@@ -29,7 +24,7 @@
 
 <br/>
 
-<img src="./assets/timeline.svg" alt="Yggdrasil Divider" width="100%" />
+<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
 
 ### ◈ THE CHRONICLE
 
@@ -53,7 +48,7 @@
 
 <br/>
 
-<img src="./assets/timeline.svg" alt="Yggdrasil Divider" width="100%" />
+<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
 
 ### ◈ THE ARMORY
 
@@ -88,7 +83,7 @@
 
 <br/>
 
-<img src="./assets/timeline.svg" alt="Yggdrasil Divider" width="100%" />
+<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
 
 ### ◈ THE SACRED TIMELINE — METRICS
 
@@ -111,7 +106,11 @@
 
 <br/>
 
-<!-- FOOTER -->
+<img src="./assets/timeline.svg" alt="Sacred Timeline Divider" width="100%" />
+
+<!-- ANIMATED YGGDRASIL WORLD TREE FINALE + FOOTER -->
 <div align="center">
+  <img src="./assets/yggdrasil-banner.gif" alt="Yggdrasil — Animated World Tree of Glowing Emerald Timelines" width="100%" />
+  <br/>
   <img src="./assets/footer.svg" alt="For All Time. Always." width="100%" />
 </div>
