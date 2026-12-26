@@ -120,7 +120,7 @@
 
 <!-- ANIMATED YGGDRASIL WORLD TREE FINALE + FOOTER -->
 <div align="center">
-  <img src="./assets/yggdrasil-banner.gif" alt="Yggdrasil — Animated World Tree of Glowing Emerald Timelines" width="100%" />
-  <br/>
+  <img src="./assets/yggdrasil-banner.gif" alt="Yggdrasil — Animated World Tree of Glowing Emerald Timelines" width="58%" />
+  <br/><br/>
   <img src="./assets/footer.svg" alt="For All Time. Always." width="100%" />
 </div>

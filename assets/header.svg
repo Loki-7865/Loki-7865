@@ -1,83 +1,61 @@
-<svg width="960" height="270" viewBox="0 0 960 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="256" viewBox="0 0 960 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Deep obsidian-emerald TVA / End of Time void -->
-    <radialGradient id="voidBg" cx="50%" cy="50%" r="64%">
-      <stop offset="0%" stop-color="#0E3829"/>
-      <stop offset="38%" stop-color="#071C15"/>
-      <stop offset="74%" stop-color="#040B08"/>
-      <stop offset="100%" stop-color="#010403"/>
+    <!-- Clean deep obsidian-emerald backdrop -->
+    <radialGradient id="bg" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#0B2C20"/>
+      <stop offset="52%" stop-color="#061510"/>
+      <stop offset="100%" stop-color="#030806"/>
     </radialGradient>
 
-    <radialGradient id="coreAura" cx="46%" cy="50%" r="32%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.28"/>
-      <stop offset="48%" stop-color="#10B981" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#010403" stop-opacity="0"/>
+    <radialGradient id="softAura" cx="50%" cy="42%" r="34%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#030806" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="letterScrim" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#020705" stop-opacity="0.72"/>
-      <stop offset="68%" stop-color="#020705" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#020705" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Metallic antique gold -->
+    <!-- Refined metallic finishes -->
     <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFF4BE"/>
-      <stop offset="36%" stop-color="#E5C158"/>
-      <stop offset="70%" stop-color="#C4952B"/>
-      <stop offset="100%" stop-color="#7F5C16"/>
+      <stop offset="0%" stop-color="#FFF3BC"/>
+      <stop offset="45%" stop-color="#E5C158"/>
+      <stop offset="100%" stop-color="#A87E22"/>
     </linearGradient>
 
-    <!-- Aged TVA bronze -->
     <linearGradient id="bronzeGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#F6C987"/>
-      <stop offset="50%" stop-color="#B97B35"/>
-      <stop offset="100%" stop-color="#6B4218"/>
+      <stop offset="0%" stop-color="#F2C887"/>
+      <stop offset="55%" stop-color="#B97B35"/>
+      <stop offset="100%" stop-color="#764B1C"/>
     </linearGradient>
 
-    <!-- Luminous emerald magic -->
     <linearGradient id="emeraldGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#D1FAE5"/>
-      <stop offset="40%" stop-color="#34D399"/>
-      <stop offset="100%" stop-color="#047857"/>
+      <stop offset="45%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
 
-    <!-- Timeline divider gradient -->
-    <linearGradient id="lineGrad" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hairline" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#10B981" stop-opacity="0.82"/>
-      <stop offset="50%" stop-color="#F3D27A" stop-opacity="0.98"/>
-      <stop offset="78%" stop-color="#34D399" stop-opacity="0.82"/>
+      <stop offset="28%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#E5C158" stop-opacity="0.82"/>
+      <stop offset="72%" stop-color="#34D399" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Sweeping cinematic sheen -->
-    <linearGradient id="sweep" x1="-300" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="sweep" x1="-260" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0"/>
-      <stop offset="48%" stop-color="#FFF2B2" stop-opacity="0.98"/>
-      <stop offset="55%" stop-color="#6EE7B7" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FFF2B2" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1340 0" dur="5.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1280 0" dur="5.8s" repeatCount="indefinite"/>
     </linearGradient>
 
-    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="4.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="glowTight" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="1.8" result="b"/>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
 
-    <clipPath id="cardClip">
-      <rect width="960" height="270" rx="16"/>
-    </clipPath>
+    <clipPath id="clip"><rect width="960" height="256" rx="16"/></clipPath>
 
     <style>
-      /* ==============================================================
-         LOKI OPENING TITLE SEQUENCE — INDEPENDENT LETTER MORPHING
-         6 distinct eras/fonts per letter, snapping to unified gold
-         ============================================================== */
+      /* Signature Loki opening-sequence morphing letters */
       .L1 { animation: show1 4.8s steps(1,end) infinite 0.00s; }
       .L2 { animation: show2 4.8s steps(1,end) infinite 0.00s; }
       .L3 { animation: show3 4.8s steps(1,end) infinite 0.00s; }
@@ -113,179 +91,89 @@
       @keyframes show5 { 0%, 66.6% { opacity: 0; } 66.7%, 83.3% { opacity: 1; } 83.4%, 100% { opacity: 0; } }
       @keyframes show6 { 0%, 83.3% { opacity: 0; } 83.4%, 100% { opacity: 1; } }
 
-      .auraPulse { animation: aura 4.8s ease-in-out infinite; }
-      .hornGlow  { animation: hPulse 3.6s ease-in-out infinite; }
-      .scanFlicker { animation: scan 3.8s ease-in-out infinite; }
-      .subFade   { animation: sFade 5.4s ease-in-out infinite; }
-      .t1 { animation: tw 3.0s ease-in-out infinite; }
-      .t2 { animation: tw 4.2s ease-in-out infinite 1.1s; }
-      .t3 { animation: tw 2.6s ease-in-out infinite 0.5s; }
-
-      @keyframes aura { 0%,100% { opacity: 0.62; } 50% { opacity: 1; } }
-      @keyframes hPulse { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
-      @keyframes scan { 0%,100% { opacity: 0.06; } 50% { opacity: 0.14; } }
-      @keyframes sFade { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
-      @keyframes tw { 0%,100% { opacity: 0.18; } 50% { opacity: 0.95; } }
+      .aura { animation: breathe 5.2s ease-in-out infinite; }
+      @keyframes breathe { 0%,100% { opacity: 0.65; } 50% { opacity: 1; } }
 
       @media (prefers-reduced-motion: reduce) {
         .L2,.L3,.L4,.L5,.L6,.O2,.O3,.O4,.O5,.O6,.K2,.K3,.K4,.K5,.K6,.I2,.I3,.I4,.I5,.I6 { opacity: 0 !important; animation: none !important; }
         .L1,.O1,.K1,.I1 { opacity: 1 !important; animation: none !important; }
-        .auraPulse,.hornGlow,.scanFlicker,.subFade,.t1,.t2,.t3 { animation: none !important; }
+        .aura { animation: none !important; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Backdrop -->
-    <rect width="960" height="270" fill="url(#voidBg)"/>
-    <rect width="960" height="270" fill="url(#coreAura)" class="auraPulse"/>
+  <g clip-path="url(#clip)">
+    <!-- Clean atmospheric canvas -->
+    <rect width="960" height="256" fill="url(#bg)"/>
+    <rect width="960" height="256" fill="url(#softAura)" class="aura"/>
 
-    <!-- Subtle Temporal Loom counter-rotating rings behind center -->
-    <g transform="translate(480, 136)">
-      <g opacity="0.24">
-        <circle r="124" stroke="#34D399" stroke-width="0.9" stroke-dasharray="10 14 2 14" fill="none"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="44s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.38">
-        <circle r="102" stroke="#D4AF37" stroke-width="1.1" stroke-dasharray="46 20 6 20" fill="none"/>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.28">
-        <circle r="80" stroke="#6EE7B7" stroke-width="0.7" stroke-dasharray="3 9" fill="none"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
-      </g>
-    </g>
-
-    <!-- Subtle TVA CRT horizontal scanline texture -->
-    <g class="scanFlicker" stroke="#34D399" stroke-width="0.6">
-      <line x1="0" y1="68"  x2="960" y2="68"/>
-      <line x1="0" y1="96"  x2="960" y2="96"/>
-      <line x1="0" y1="124" x2="960" y2="124"/>
-      <line x1="0" y1="152" x2="960" y2="152"/>
-      <line x1="0" y1="180" x2="960" y2="180"/>
-    </g>
-
-    <!-- Drifting temporal dust / spores -->
-    <g>
-      <circle class="t1" cx="68"  cy="54"  r="1.4" fill="#6EE7B7"/>
-      <circle class="t2" cx="144" cy="196" r="1.2" fill="#D4AF37"/>
-      <circle class="t3" cx="206" cy="68"  r="1.3" fill="#A7F3D0"/>
-      <circle class="t1" cx="748" cy="64"  r="1.3" fill="#D4AF37"/>
-      <circle class="t2" cx="818" cy="192" r="1.4" fill="#6EE7B7"/>
-      <circle class="t3" cx="892" cy="82"  r="1.2" fill="#E6F4EE"/>
-      <circle class="t2" cx="108" cy="128" r="1.0" fill="#34D399"/>
-      <circle class="t1" cx="852" cy="136" r="1.0" fill="#D4AF37"/>
-    </g>
-
-    <!-- Sacred Timeline threads sweeping across -->
-    <g fill="none" stroke-linecap="round">
-      <path d="M0 136 C140 136 200 98 320 122 C390 136 430 136 480 136 C530 136 570 136 640 122 C760 98 820 136 960 136"
-            stroke="url(#lineGrad)" stroke-width="1.25" opacity="0.65"/>
-      <path d="M0 150 C150 172 240 112 350 140 C420 158 450 136 480 136 C510 136 540 158 610 140 C720 112 810 172 960 150"
-            stroke="#10B981" stroke-width="0.9" opacity="0.38"/>
-    </g>
-
-    <!-- Traveling sparks along Sacred Timeline -->
-    <circle r="2.6" fill="#F3D27A" filter="url(#glowTight)">
-      <animateMotion dur="5.0s" repeatCount="indefinite"
-        path="M0 136 C140 136 200 98 320 122 C390 136 430 136 480 136 C530 136 570 136 640 122 C760 98 820 136 960 136"/>
-      <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.08;0.92;1" dur="5.0s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="2.2" fill="#6EE7B7" filter="url(#glowTight)">
-      <animateMotion dur="6.2s" repeatCount="indefinite"
-        path="M960 150 C810 172 720 112 610 140 C540 158 510 136 480 136 C450 136 420 158 350 140 C240 112 150 172 0 150"/>
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.9;1" dur="6.2s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Curved gold Loki horns crest -->
-    <g transform="translate(480, 44)" filter="url(#glowSoft)" class="hornGlow">
-      <path d="M-38 8 C-34 -18 -14 -28 -3 -4 C-13 -9 -24 -4 -27 8 Z" fill="url(#goldGrad)"/>
-      <path d="M38 8 C34 -18 14 -28 3 -4 C13 -9 24 -4 27 8 Z" fill="url(#goldGrad)"/>
-      <polygon points="0,-7 6,0 0,7 -6,0" fill="#34D399"/>
-      <circle cx="0" cy="0" r="2.2" fill="#E6F4EE"/>
-    </g>
-
-    <!-- Seamless radial scrim so shifting letters pop clearly -->
-    <ellipse cx="480" cy="136" rx="280" ry="50" fill="url(#letterScrim)"/>
-
-    <!-- ===============================================================
-         ICONIC LOKI OPENING SEQUENCE: EACH LETTER MORPHS INDEPENDENTLY
-         =============================================================== -->
-    <g filter="url(#glowTight)" text-anchor="middle" dominant-baseline="central">
-      <!-- LETTER: L (x = 290) -->
-      <text class="L1" x="290" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" fill="url(#goldGrad)">L</text>
-      <text class="L2" x="290" y="136" font-family="Impact, 'Arial Narrow', sans-serif" font-size="80" fill="url(#emeraldGrad)">L</text>
-      <text class="L3" x="290" y="136" font-family="'Courier New', monospace" font-size="76" font-weight="700" fill="#E6F4EE" stroke="#D4AF37" stroke-width="1.2">L</text>
-      <text class="L4" x="290" y="136" font-family="Palatino, 'Book Antiqua', serif" font-size="82" font-style="italic" font-weight="700" fill="url(#bronzeGrad)">L</text>
-      <text class="L5" x="290" y="136" font-family="'Arial Black', Helvetica, sans-serif" font-size="72" fill="none" stroke="#34D399" stroke-width="2.6">L</text>
-      <text class="L6" x="290" y="136" font-family="Trebuchet MS, sans-serif" font-size="78" font-weight="900" fill="#F3D27A">L</text>
-
-      <!-- LETTER: O (x = 374) -->
-      <text class="O1" x="374" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" fill="url(#goldGrad)">O</text>
-      <text class="O2" x="374" y="136" font-family="'Arial Black', Helvetica, sans-serif" font-size="72" fill="none" stroke="#D4AF37" stroke-width="2.6">O</text>
-      <text class="O3" x="374" y="136" font-family="Palatino, 'Book Antiqua', serif" font-size="82" font-style="italic" font-weight="700" fill="url(#emeraldGrad)">O</text>
-      <text class="O4" x="374" y="136" font-family="Impact, 'Arial Narrow', sans-serif" font-size="80" fill="#FFF2B2">O</text>
-      <text class="O5" x="374" y="136" font-family="'Courier New', monospace" font-size="76" font-weight="700" fill="url(#bronzeGrad)">O</text>
-      <text class="O6" x="374" y="136" font-family="Trebuchet MS, sans-serif" font-size="76" font-weight="900" fill="none" stroke="#6EE7B7" stroke-width="2.4">O</text>
-
-      <!-- LETTER: K (x = 458) -->
-      <text class="K1" x="458" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" fill="url(#goldGrad)">K</text>
-      <text class="K2" x="458" y="136" font-family="'Courier New', monospace" font-size="76" font-weight="700" fill="url(#emeraldGrad)">K</text>
-      <text class="K3" x="458" y="136" font-family="Impact, 'Arial Narrow', sans-serif" font-size="80" fill="url(#bronzeGrad)">K</text>
-      <text class="K4" x="458" y="136" font-family="'Arial Black', Helvetica, sans-serif" font-size="72" fill="none" stroke="#6EE7B7" stroke-width="2.6">K</text>
-      <text class="K5" x="458" y="136" font-family="Palatino, 'Book Antiqua', serif" font-size="82" font-style="italic" font-weight="700" fill="#E5C158">K</text>
-      <text class="K6" x="458" y="136" font-family="Trebuchet MS, sans-serif" font-size="76" font-weight="900" fill="#E6F4EE" stroke="#10B981" stroke-width="1.2">K</text>
-
-      <!-- LETTER: I (x = 524) -->
-      <text class="I1" x="524" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" fill="url(#goldGrad)">I</text>
-      <text class="I2" x="524" y="136" font-family="Palatino, 'Book Antiqua', serif" font-size="82" font-style="italic" font-weight="700" fill="#6EE7B7">I</text>
-      <text class="I3" x="524" y="136" font-family="'Arial Black', Helvetica, sans-serif" font-size="74" fill="none" stroke="#F3D27A" stroke-width="2.5">I</text>
-      <text class="I4" x="524" y="136" font-family="'Courier New', monospace" font-size="76" font-weight="700" fill="url(#emeraldGrad)">I</text>
-      <text class="I5" x="524" y="136" font-family="Impact, 'Arial Narrow', sans-serif" font-size="80" fill="url(#bronzeGrad)">I</text>
-      <text class="I6" x="524" y="136" font-family="Trebuchet MS, sans-serif" font-size="76" font-weight="900" fill="#FFF2B2">I</text>
-
-      <!-- VARIANT NUMBER: -7865 (anchored crisp monospace mint) -->
-      <text x="636" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
-            font-size="40" font-weight="700" letter-spacing="4" fill="#6EE7B7" opacity="0.95">
-        -7865
-      </text>
-      <!-- Subtle shimmer gliding across -7865 -->
-      <text x="636" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
-            font-size="40" font-weight="700" letter-spacing="4" fill="url(#sweep)" opacity="0.55">
-        -7865
-      </text>
-    </g>
-
-    <!-- Tagline -->
-    <text x="480" y="204" text-anchor="middle" class="subFade"
+    <!-- Minimal subtle greeting -->
+    <text x="480" y="42" text-anchor="middle"
           font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
-          font-size="11.5" font-weight="600" letter-spacing="4.2" fill="#A7F3D0">
-      DEVELOPER  ·  PROBLEM SOLVER  ·  WEAVER OF TIMELINES
+          font-size="11" font-weight="600" letter-spacing="3.5" fill="#6EE7B7" opacity="0.72">
+      HELLO, I'M
     </text>
 
-    <!-- Framing hairlines with shimmer -->
-    <line x1="72" y1="24" x2="888" y2="24" stroke="url(#lineGrad)" stroke-width="0.9" opacity="0.62"/>
-    <line x1="72" y1="246" x2="888" y2="246" stroke="url(#lineGrad)" stroke-width="0.9" opacity="0.62"/>
-    <line x1="72" y1="24" x2="888" y2="24" stroke="url(#sweep)" stroke-width="1.6"/>
-    <line x1="72" y1="246" x2="888" y2="246" stroke="url(#sweep)" stroke-width="1.6"/>
+    <!-- LOKI (morphing opening-sequence effect) + subtle -7865 -->
+    <g filter="url(#glowSoft)" text-anchor="middle" dominant-baseline="central">
+      <!-- L -->
+      <text class="L1" x="308" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">L</text>
+      <text class="L2" x="308" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#emeraldGrad)">L</text>
+      <text class="L3" x="308" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="#E6F4EE" stroke="#D4AF37" stroke-width="1">L</text>
+      <text class="L4" x="308" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="url(#bronzeGrad)">L</text>
+      <text class="L5" x="308" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#34D399" stroke-width="2.2">L</text>
+      <text class="L6" x="308" y="114" font-family="Trebuchet MS, sans-serif" font-size="68" font-weight="900" fill="#F3D27A">L</text>
 
-    <!-- TVA corner brackets & coordinates -->
-    <g stroke="#D4AF37" stroke-width="1.4" opacity="0.68" fill="none">
-      <path d="M22 44 L22 22 L44 22"/>
-      <path d="M938 44 L938 22 L916 22"/>
-      <path d="M22 226 L22 248 L44 248"/>
-      <path d="M938 226 L938 248 L916 248"/>
+      <!-- O -->
+      <text class="O1" x="382" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">O</text>
+      <text class="O2" x="382" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#D4AF37" stroke-width="2.2">O</text>
+      <text class="O3" x="382" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="url(#emeraldGrad)">O</text>
+      <text class="O4" x="382" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="#FFF2B2">O</text>
+      <text class="O5" x="382" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#bronzeGrad)">O</text>
+      <text class="O6" x="382" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="none" stroke="#6EE7B7" stroke-width="2.1">O</text>
+
+      <!-- K -->
+      <text class="K1" x="456" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">K</text>
+      <text class="K2" x="456" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#emeraldGrad)">K</text>
+      <text class="K3" x="456" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#bronzeGrad)">K</text>
+      <text class="K4" x="456" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#6EE7B7" stroke-width="2.2">K</text>
+      <text class="K5" x="456" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="#E5C158">K</text>
+      <text class="K6" x="456" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="#E6F4EE" stroke="#10B981" stroke-width="1">K</text>
+
+      <!-- I -->
+      <text class="I1" x="514" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">I</text>
+      <text class="I2" x="514" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="#6EE7B7">I</text>
+      <text class="I3" x="514" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="64" fill="none" stroke="#F3D27A" stroke-width="2.1">I</text>
+      <text class="I4" x="514" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#emeraldGrad)">I</text>
+      <text class="I5" x="514" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#bronzeGrad)">I</text>
+      <text class="I6" x="514" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="#FFF2B2">I</text>
+
+      <!-- -7865 cleanly anchored -->
+      <text x="614" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="36" font-weight="600" letter-spacing="3.5" fill="#6EE7B7" opacity="0.92">
+        -7865
+      </text>
     </g>
-    <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="2.2" fill="#6EE7B7" opacity="0.65">
-      TVA // FILE L1130
-    </text>
-    <text x="924" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="2.2" fill="#D4AF37" opacity="0.72">
-      VARIANT: LOKI-7865
-    </text>
-    <text x="480" y="234" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="3.6" fill="#6EE7B7" opacity="0.52">
-      BURDENED WITH GLORIOUS PURPOSE
+
+    <!-- Single clean shimmering divider line -->
+    <line x1="200" y1="164" x2="760" y2="164" stroke="url(#hairline)" stroke-width="1"/>
+    <line x1="200" y1="164" x2="760" y2="164" stroke="url(#sweep)" stroke-width="1.5"/>
+
+    <!-- Main intro headline -->
+    <text x="480" y="196" text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="20" font-weight="600" letter-spacing="0.8" fill="#E6F4EE">
+      Building Innovative Tech Solutions
     </text>
 
-    <rect x="0.75" y="0.75" width="958.5" height="268.5" rx="15.5" stroke="#10B981" stroke-opacity="0.28" stroke-width="1.5"/>
+    <!-- Short, calm bio line -->
+    <text x="480" y="222" text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="13.5" font-weight="400" letter-spacing="0.3" fill="#9AC2B3">
+      Full-stack developer &amp; problem solver focused on clean code, scalable systems, and meaningful products.
+    </text>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="958.5" height="254.5" rx="15.5" stroke="#10B981" stroke-opacity="0.22" stroke-width="1.5"/>
   </g>
 </svg>
