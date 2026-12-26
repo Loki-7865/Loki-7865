@@ -114,45 +114,39 @@
       HELLO, I'M
     </text>
 
-    <!-- LOKI (morphing opening-sequence effect) + subtle -7865 -->
+    <!-- LOKI (morphing opening-sequence effect, centered) -->
     <g filter="url(#glowSoft)" text-anchor="middle" dominant-baseline="central">
       <!-- L -->
-      <text class="L1" x="308" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">L</text>
-      <text class="L2" x="308" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#emeraldGrad)">L</text>
-      <text class="L3" x="308" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="#E6F4EE" stroke="#D4AF37" stroke-width="1">L</text>
-      <text class="L4" x="308" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="url(#bronzeGrad)">L</text>
-      <text class="L5" x="308" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#34D399" stroke-width="2.2">L</text>
-      <text class="L6" x="308" y="114" font-family="Trebuchet MS, sans-serif" font-size="68" font-weight="900" fill="#F3D27A">L</text>
+      <text class="L1" x="366" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">L</text>
+      <text class="L2" x="366" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#emeraldGrad)">L</text>
+      <text class="L3" x="366" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="#E6F4EE" stroke="#D4AF37" stroke-width="1">L</text>
+      <text class="L4" x="366" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="url(#bronzeGrad)">L</text>
+      <text class="L5" x="366" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#34D399" stroke-width="2.2">L</text>
+      <text class="L6" x="366" y="114" font-family="Trebuchet MS, sans-serif" font-size="68" font-weight="900" fill="#F3D27A">L</text>
 
       <!-- O -->
-      <text class="O1" x="382" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">O</text>
-      <text class="O2" x="382" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#D4AF37" stroke-width="2.2">O</text>
-      <text class="O3" x="382" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="url(#emeraldGrad)">O</text>
-      <text class="O4" x="382" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="#FFF2B2">O</text>
-      <text class="O5" x="382" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#bronzeGrad)">O</text>
-      <text class="O6" x="382" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="none" stroke="#6EE7B7" stroke-width="2.1">O</text>
+      <text class="O1" x="444" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">O</text>
+      <text class="O2" x="444" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#D4AF37" stroke-width="2.2">O</text>
+      <text class="O3" x="444" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="url(#emeraldGrad)">O</text>
+      <text class="O4" x="444" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="#FFF2B2">O</text>
+      <text class="O5" x="444" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#bronzeGrad)">O</text>
+      <text class="O6" x="444" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="none" stroke="#6EE7B7" stroke-width="2.1">O</text>
 
       <!-- K -->
-      <text class="K1" x="456" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">K</text>
-      <text class="K2" x="456" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#emeraldGrad)">K</text>
-      <text class="K3" x="456" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#bronzeGrad)">K</text>
-      <text class="K4" x="456" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#6EE7B7" stroke-width="2.2">K</text>
-      <text class="K5" x="456" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="#E5C158">K</text>
-      <text class="K6" x="456" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="#E6F4EE" stroke="#10B981" stroke-width="1">K</text>
+      <text class="K1" x="522" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">K</text>
+      <text class="K2" x="522" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#emeraldGrad)">K</text>
+      <text class="K3" x="522" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#bronzeGrad)">K</text>
+      <text class="K4" x="522" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="62" fill="none" stroke="#6EE7B7" stroke-width="2.2">K</text>
+      <text class="K5" x="522" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="#E5C158">K</text>
+      <text class="K6" x="522" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="#E6F4EE" stroke="#10B981" stroke-width="1">K</text>
 
       <!-- I -->
-      <text class="I1" x="514" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">I</text>
-      <text class="I2" x="514" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="#6EE7B7">I</text>
-      <text class="I3" x="514" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="64" fill="none" stroke="#F3D27A" stroke-width="2.1">I</text>
-      <text class="I4" x="514" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#emeraldGrad)">I</text>
-      <text class="I5" x="514" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#bronzeGrad)">I</text>
-      <text class="I6" x="514" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="#FFF2B2">I</text>
-
-      <!-- -7865 cleanly anchored -->
-      <text x="614" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
-            font-size="36" font-weight="600" letter-spacing="3.5" fill="#6EE7B7" opacity="0.92">
-        -7865
-      </text>
+      <text class="I1" x="586" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="url(#goldGrad)">I</text>
+      <text class="I2" x="586" y="114" font-family="Palatino, 'Book Antiqua', serif" font-size="72" font-style="italic" font-weight="700" fill="#6EE7B7">I</text>
+      <text class="I3" x="586" y="114" font-family="'Arial Black', Helvetica, sans-serif" font-size="64" fill="none" stroke="#F3D27A" stroke-width="2.1">I</text>
+      <text class="I4" x="586" y="114" font-family="'Courier New', monospace" font-size="66" font-weight="700" fill="url(#emeraldGrad)">I</text>
+      <text class="I5" x="586" y="114" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" fill="url(#bronzeGrad)">I</text>
+      <text class="I6" x="586" y="114" font-family="Trebuchet MS, sans-serif" font-size="66" font-weight="900" fill="#FFF2B2">I</text>
     </g>
 
     <!-- Single clean shimmering divider line -->
